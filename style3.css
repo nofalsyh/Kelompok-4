@@ -1,0 +1,138 @@
+/* ===== STYLE UMUM ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: #ffffff;
+    color: #222;
+    min-height: 100vh;
+  }
+  
+  /* ===== TOP BAR ===== */
+  .top-bar {
+    background-color: #2ebf4f;
+    padding: 10px 0;
+    text-align: left;
+  }
+  
+  .top-bar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+    transition: 0.3s;
+    font-size: 15px;
+  }
+  
+  .top-bar a:hover,
+  .top-bar .active {
+    color: #dfffe2;
+    text-decoration: underline;
+  }
+  
+  /* ===== NAVBAR ===== */
+  .navbar {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 90%;
+    margin: auto;
+    padding: 15px 0;    
+  }
+  
+  .logo {
+    color: #2ebf4f;
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  .logo span {
+    color: #111;
+  }
+  
+  /* ===== HALAMAN CEK PESANAN ===== */
+  .cek-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 80vh;
+    background: linear-gradient(180deg, #2ebf4f 30%, #ffffff 70%);
+  }
+  
+  .cek-container h2 {
+    font-size: 32px;
+    color: #2ebf4f;
+    margin-bottom: 30px;
+  }
+  
+  .cek-box {
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px 60px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    width: 400px;
+  }
+  
+  .cek-box h3 {
+    color: #2ebf4f;
+    margin-bottom: 25px;
+    font-size: 22px;
+  }
+  
+  .cek-box table {
+    width: 100%;
+  }
+  
+  .cek-box td {
+    text-align: left;
+    padding: 8px 0;
+  }
+  
+  .cek-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .cek-box input:focus {
+    border-color: #2ebf4f;
+  }
+  
+  .cek-box button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #2ebf4f;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .cek-box button:hover {
+    background: #23973c;
+  }
+  
+  /* ===== FOOTER ===== */
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    background: #fff;
+    color: #555;
+    border-top: 1px solid #eee;
+  }
+  

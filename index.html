@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CENTRAL PART - Gaming & PC Setup</title>
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+  <!-- Header Bar -->
+  <header class="top-bar">
+    <div class="container">
+      <div class="right-links">
+        <a href="index.html">Home</a>
+        <a href="cara-belanja.html">Cara Berbelanja</a>
+        <a href="cek-pesanan.html">Cek Status Pesanan</a>
+        <a href="masuk.html">Masuk</a>
+        <a href="daftar.html">Daftar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">CENTRAL<span>PART</span></h1>
+      <input type="text" placeholder="Cari PC Gaming..." class="search-box">
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner"> 
+    <div class="banner-content"> 
+      <div class="banner-text"> 
+        <h2>CENTRAL PART</h2> 
+        <h1>CARI COMPUTER PART UNTUK SET UP PC ??</h1>
+        <div class="price-box">
+          <p class="new-price">DI CENTRAL PART SOLUSI NYA!!</p>
+        </div>
+        <p class="availability">Available on: Marketplace CENTRAL PART</p>
+      </div> 
+      <div class="banner-image"> 
+        <img src="setup pc.webp" alt="Gaming PC"> 
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Section -->
+  <section class="categories">
+    <h2>Shop by Categories</h2>
+    <div class="category-grid">
+
+      <div class="cat-card" data-link="pc.html"><img src="pc.png" alt=""><p>PC</p></div>
+      <div class="cat-card" data-link="laptop.html"><img src="laptop.png" alt=""><p>Laptop</p></div>
+      <div class="cat-card" data-link="processor.html"><img src="cpu.png" alt=""><p>Processor</p></div>
+      <div class="cat-card" data-link="ram.html"><img src="ram.png" alt=""><p>RAM</p></div>
+      <div class="cat-card" data-link="vga.html"><img src="vga.card.png" alt=""><p>VGA</p></div>
+      <div class="cat-card" data-link="harddrive.html"><img src="hard.drive.png" alt=""><p>Hard Drive</p></div>
+      <div class="cat-card" data-link="monitor.html"><img src="monitor.png" alt=""><p>Monitor</p></div>
+      <div class="cat-card" data-link="keyboard.html"><img src="keyboard.png" alt=""><p>Keyboard</p></div>
+      <div class="cat-card" data-link="mouse.html"><img src="mouse.png" alt=""><p>Mouse</p></div>
+      <div class="cat-card" data-link="cooling.html"><img src="cooling.png" alt=""><p>Cooling</p></div>
+      <div class="cat-card" data-link="casing.html"><img src="casing.png" alt=""><p>Casing PC</p></div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>M NOFAL SYAHWALUDIN I.2410354 ANSAR ABDI DWI SAPUTRA I.2410050 GHIFARI HENDRAWANSYAH I.2410070</p>
+  </footer>
+
+  <!-- Script pindah halaman -->
+  <script>
+    document.querySelectorAll('.cat-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const targetPage = card.getAttribute('data-link');
+        if (targetPage) {
+          window.location.href = targetPage;
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
